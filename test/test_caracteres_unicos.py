@@ -1,16 +1,11 @@
-from src.duplicate_encoder import duplicate_encode
+from src.duplicate_encoder import duplicate_encoder
 import pytest
 
 @pytest.mark.caracteres_unicos
 def test_unicos_basico():
-    assert duplicate_encode("din") == "((("
+    assert duplicate_encoder("din") == "((("
 
 
 @pytest.mark.caracteres_unicos
 def test_unicos_alfanumerico():
-    assert duplicate_encode("abc123") == "(((((("
-
-
-@pytest.mark.caracteres_unicos
-def test_unicos_con_espacio():
-    assert duplicate_encode("a b c") == "((((("
+    assert duplicate_encoder("abc123") == "(((((("

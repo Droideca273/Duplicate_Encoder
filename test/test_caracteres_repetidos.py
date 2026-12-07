@@ -1,16 +1,16 @@
-from src.duplicate_encoder import duplicate_encode
+from src.duplicate_encoder import duplicate_encoder
 import pytest
 
 @pytest.mark.caracteres_repetidos
 def test_repetidos_alternados():
-    assert duplicate_encode("recede") == "()()()"
+    assert duplicate_encoder("recede") == "()()()"
 
 
 @pytest.mark.caracteres_repetidos
 def test_repetidos_todos_iguales():
-    assert duplicate_encode("aaaa") == "))))"
+    assert duplicate_encoder("aaaa") == "))))"
 
 
 @pytest.mark.caracteres_repetidos
 def test_repetidos_parciales():
-    assert duplicate_encode("banana") == "()()()"
+    assert duplicate_encoder("banana") == "()))))"
